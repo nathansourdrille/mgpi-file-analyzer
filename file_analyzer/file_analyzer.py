@@ -23,7 +23,7 @@ def main():
     args = parser.parse_args()
 
     if not os.path.exists(args.filename):
-        print(f"Erreur : le fichier '{args.filename}' est introuvable.")
+        print(f"Erreur : Le fichier '{args.filename}' est introuvable.")
         sys.exit(1)
 
     try:
@@ -41,7 +41,7 @@ def main():
         print(to_upper(content))
     elif args.command == "char":
         if not args.argument:
-            print("Erreur : veuillez indiquer un caractère à rechercher")
+            print("Erreur : Veuillez fournir le caractère à rechercher.")
             sys.exit(1)
         print(count_char(content, args.argument))
 
