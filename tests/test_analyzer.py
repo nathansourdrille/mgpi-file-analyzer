@@ -1,6 +1,6 @@
 import pytest
 import os
-from file_analyzer import count_lines, count_words
+from file_analyzer.file_analyzer import count_lines, count_words
 
 def test_basic_analysis():
     test_file = "test_ci.txt"
