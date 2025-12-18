@@ -1,0 +1,11 @@
+Scrum est une méthode Agile pour le développement de projets logiciels. Il se compose d'équipes de petites tailles avec des rôles bien définis.
+
+Le Product Owner est responsable de maximiser la valeur du produit résultant du travail de l'équipe de développement. Il gère le Product Backlog.
+
+Le Scrum Master est responsable de promouvoir et de supporter Scrum tel que défini dans le Guide Scrum. Il aide l'équipe à rester concentrée et élimine les obstacles.
+
+L'Équipe de Développement construit l'incrément. Elle est auto-organisée et pluridisciplinaire.
+
+Le travail est divisé en Sprints, qui sont des itérations courtes et fixes. Chaque Sprint aboutit à un incrément potentiellement livrable.
+
+
